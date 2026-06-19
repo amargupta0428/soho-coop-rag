@@ -1,0 +1,11 @@
+key,name,records,buildings,error
+hpd_violations,HPD Violations,864,100,
+hpd_complaints,HPD Complaints & Problems,381,52,
+dob_violations,DOB Violations,3706,114,
+ecb_violations,ECB Violations,941,109,
+dob_complaints,DOB Complaints,1403,111,
+dob_jobs,DOB Job/Permit Filings,3125,116,
+lpc_permits,LPC Landmark Permits,4415,116,
+dof_sales,DOF Property Sales,516,100,
+dof_assessment,DOF Property Assessment,1044,116,
+srv_311,311 Service Requests,4366,116,

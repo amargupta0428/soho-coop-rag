@@ -1,0 +1,48 @@
+{
+  "mean_precision_keyword": 0.333,
+  "mean_precision_vector": 0.375,
+  "per_question": [
+    {
+      "question": "buildings with ornate decorative metal-fronted facades",
+      "attribute": "cast_iron",
+      "gt_size": 38,
+      "precision_keyword": 0.25,
+      "precision_vector": 0.25
+    },
+    {
+      "question": "co-ops clad in natural masonry stone rather than metal",
+      "attribute": "stone",
+      "gt_size": 21,
+      "precision_keyword": 0.5,
+      "precision_vector": 0.12
+    },
+    {
+      "question": "structures originally built for industrial production",
+      "attribute": "industrial",
+      "gt_size": 14,
+      "precision_keyword": 0.38,
+      "precision_vector": 0.88
+    },
+    {
+      "question": "architecture in a restrained Greek-inspired classical ornamental style",
+      "attribute": "neogrec",
+      "gt_size": 14,
+      "precision_keyword": 0.12,
+      "precision_vector": 0.62
+    },
+    {
+      "question": "loft buildings used for goods storage and distribution",
+      "attribute": "warehouse",
+      "gt_size": 32,
+      "precision_keyword": 0.25,
+      "precision_vector": 0.0
+    },
+    {
+      "question": "elegant European Renaissance-influenced design",
+      "attribute": "renaissance",
+      "gt_size": 11,
+      "precision_keyword": 0.5,
+      "precision_vector": 0.38
+    }
+  ]
+}

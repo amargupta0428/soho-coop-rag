@@ -1,0 +1,14 @@
+# --- Data foundation ---
+httpx>=0.27
+pandas>=2.2
+python-dotenv>=1.0
+
+# --- Index + generation (M3/M4) ---
+openai>=1.40           # embeddings (text-embedding-3-small)
+anthropic>=0.40        # generation + LLM-as-judge
+psycopg[binary]>=3.2
+pgvector>=0.3
+
+# --- API + serving (M4/M5) ---
+# fastapi>=0.115
+# uvicorn>=0.32

@@ -1,0 +1,21 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.env
+
+# Node
+web/node_modules/
+web/.next/
+
+# Data — raw pulls are reproducible from scripts; keep small committed samples only
+data/*.csv
+data/*.json
+data/*.parquet
+data/records/*.csv
+data/lpc_reports/
+!data/records/_manifest.csv
+!data/samples/
+
+# OS
+.DS_Store

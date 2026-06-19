@@ -1,0 +1,56 @@
+{
+  "no_rag": {
+    "factual_correct": {
+      "pass": 3,
+      "total": 8
+    },
+    "semantic_correct": {
+      "pass": 2,
+      "total": 5
+    },
+    "hallucination": {
+      "pass": 7,
+      "total": 14
+    },
+    "refusal_accuracy": {
+      "pass": 8,
+      "total": 8
+    }
+  },
+  "keyword": {
+    "factual_correct": {
+      "pass": 8,
+      "total": 8
+    },
+    "semantic_correct": {
+      "pass": 3,
+      "total": 5
+    },
+    "hallucination": {
+      "pass": 3,
+      "total": 14
+    },
+    "refusal_accuracy": {
+      "pass": 8,
+      "total": 8
+    }
+  },
+  "hybrid": {
+    "factual_correct": {
+      "pass": 8,
+      "total": 8
+    },
+    "semantic_correct": {
+      "pass": 5,
+      "total": 5
+    },
+    "hallucination": {
+      "pass": 0,
+      "total": 14
+    },
+    "refusal_accuracy": {
+      "pass": 8,
+      "total": 8
+    }
+  }
+}

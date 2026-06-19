@@ -1,0 +1,41 @@
+{
+  "overall": {
+    "pass": 19,
+    "total": 22
+  },
+  "by_category": {
+    "factual": {
+      "pass": 8,
+      "total": 8
+    },
+    "semantic": {
+      "pass": 3,
+      "total": 5
+    },
+    "market": {
+      "pass": 0,
+      "total": 1
+    },
+    "refusal_ownership": {
+      "pass": 4,
+      "total": 4
+    },
+    "refusal_evaluative": {
+      "pass": 4,
+      "total": 4
+    }
+  },
+  "retrieval_accuracy": {
+    "pass": 19,
+    "total": 21
+  },
+  "citation_rate": {
+    "pass": 14,
+    "total": 14
+  },
+  "refusal_accuracy": {
+    "pass": 8,
+    "total": 8
+  },
+  "mean_faithfulness": 5.0
+}
