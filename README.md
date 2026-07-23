@@ -1,5 +1,7 @@
 # SoHo Co-op RAG
 
+[![tests](https://github.com/amargupta0428/soho-coop-rag/actions/workflows/tests.yml/badge.svg)](https://github.com/amargupta0428/soho-coop-rag/actions/workflows/tests.yml)
+
 A retrieval-augmented question-answering system over **every cooperative apartment building in NYC's SoHo–Cast Iron Historic District** (116 buildings), built entirely from **free, public data**. Ask it a question in plain English and get a grounded, cited answer, routed to SQL or vector search depending on what the question needs.
 
 > **Why this exists:** a portfolio project demonstrating production-grade RAG engineering end-to-end. The hard part of RAG isn't the LLM call: it's the data integration, the retrieval strategy, the guardrails, and proving it works. This project is deliberately weighted toward that.
