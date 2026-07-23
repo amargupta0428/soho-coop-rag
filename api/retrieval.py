@@ -22,7 +22,15 @@ from pgvector.psycopg import register_vector
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 import config
 
-_oc = OpenAI(api_key=config.require("OPENAI_API_KEY"))
+_oc: OpenAI | None = None
+
+
+def _openai() -> OpenAI:
+    global _oc
+    if _oc is None:
+        _oc = OpenAI(api_key=config.require("OPENAI_API_KEY"))
+    return _oc
+
 
 _BUILDINGS_CACHE: list[tuple[str, str]] | None = None  # (bbl, address)
 
@@ -56,7 +64,7 @@ def building_filter(question: str) -> str | None:
 
 
 def embed_query(q: str) -> np.ndarray:
-    return np.array(_oc.embeddings.create(model=config.EMBED_MODEL, input=q).data[0].embedding,
+    return np.array(_openai().embeddings.create(model=config.EMBED_MODEL, input=q).data[0].embedding,
                     dtype=np.float32)
 
 
