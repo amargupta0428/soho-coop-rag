@@ -136,3 +136,5 @@ Intentionally **not** deployed as a public endpoint: it answers questions about 
 ---
 
 *Built with Python · FastAPI · PostgreSQL + pgvector · OpenAI embeddings · Claude generation · OpenAI `gpt-4o` judge. Data © NYC Open Data / NYC Landmarks Preservation Commission (public records). MIT licensed.*
+
+*AI involvement: this project was built with heavy use of Claude (Anthropic) for code and analysis; all results were verified by the author.*
