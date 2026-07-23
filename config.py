@@ -23,7 +23,6 @@ DATABASE_URL = os.environ.get("DATABASE_URL", "postgresql://localhost:5432/soho_
 # Model choices (see plan)
 EMBED_MODEL = "text-embedding-3-small"   # 1536-dim, cheap, strong
 GEN_MODEL = "claude-sonnet-4-6"          # grounded answers in the demo
-JUDGE_MODEL = "claude-sonnet-4-6"        # LLM-as-judge for evals
 
 
 def require(name: str) -> str:
